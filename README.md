@@ -2,7 +2,7 @@
 
 <!-- badges: start -->
 [![CRAN_Status_Badge](https://www.r-pkg.org/badges/version/UniversalCVI)](https://cran.r-project.org/package=UniversalCVI)
-[![downloads](https://cranlogs.r-pkg.org/badges/UniversalCVI)](https://github.com/r-hub/cranlogs.app)
+[![downloads](https://cranlogs.r-pkg.org/badges/UniversalCVI?color=green)](https://github.com/r-hub/cranlogs.app)
 <!-- badges: end -->
 
 **UniversalCVI** package is an effective tool for evaluating clustering results by several cluster validity indices. It has functions to compute several indices as listed below for a user specified range of numbers of clusters and compare them in grid plots. The package is compatible with eight clustering methods including K-means, fuzzy C-means (FCM), expectation-maximization (EM) clustering, and hierarchical clustering (single, average, complete, ward.D, and ward.D2 linkage). Moreover, the UniversalCVI package has a function that computes the accuracy of clustering results when the true classes are known, including a new function that supports clustering results obtained from any clustering algorithms.
